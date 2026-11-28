@@ -1,3 +1,8 @@
+local colors = {
+	main = "#4fa6ed",
+	inactive = "#BCC4C9",
+}
+
 -- For Yazi 26.9.1 only
 -- require("test"):setup()
 require("custom-back"):setup()
@@ -27,10 +32,10 @@ require("simple-tag"):setup({
 		["*"] = "#bf68d9",
 		-- color for tag with key = "q"
 		["$"] = "green",
-		["`"] = "#4fa6ed",
+		["`"] = "#8ebd6b",
 		["~"] = "#E55561",
 		["p"] = "red",
-		["w"] = "#4fa6ed",
+		["w"] = "#cc9057",
 	},
 	icons = {
 		default = "󰚋",
@@ -78,10 +83,10 @@ require("restore"):setup({
 	-- position = { "center", w = 120, h = 40 },
 	show_confirm = true,
 	theme = {
-		title = "#ffe0cd",
+		title = colors.main,
 		header = "green",
 		header_warning = "red",
-		list_item = { odd = "#ffe0cd", even = "cyan" },
+		list_item = { odd = colors.main, even = "cyan" },
 	},
 })
 
@@ -125,8 +130,8 @@ require("relative-motions"):setup({
 	show_motion = true,
 	smart_truncate = true,
 	line_numbers_styles = {
-		hovered = ui.Style():fg("#61afef"),
-		normal = ui.Style():fg("#494D56"),
+		hovered = ui.Style():fg(colors.main),
+		normal = ui.Style():fg(colors.inactive),
 	},
 })
 
@@ -203,14 +208,14 @@ require("yamb"):setup({
 
 require("projects"):setup({
 	save = {
-		method = "yazi", -- yazi | lua
+		method = "lua", -- yazi | lua
 		lua_save_path = os.getenv("HOME") .. "/.config/yazi/projects.json", -- windows: "%APPDATA%/yazi/state/projects.json", unix: "~/.config/yazi/state/projects.json"
 	},
 	last = {
 		update_after_save = true,
 		update_after_load = true,
 		update_before_quit = true,
-		load_after_start = true,
+		load_after_start = false,
 	},
 	merge = {
 		quit_after_merge = true,
@@ -270,7 +275,7 @@ Header:children_add(function()
 		return ui.Line({})
 	end
 	return ui.Span(" " .. ya.user_name() .. "@" .. ya.host_name() .. ":")
-		:style(ui.Style():fg("#ffe0cd"):bg("reset"):bold())
+		:style(ui.Style(th.tabs.active):bg("reset"):bold())
 end, 500, Header.LEFT)
 
 --------------------------------- Components -----------------------------------------

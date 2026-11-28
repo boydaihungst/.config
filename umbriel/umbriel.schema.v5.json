@@ -1292,6 +1292,16 @@
             "default": 8
           },
           "cyclic_workspaces": { "type": "boolean", "default": false },
+          "color_profile": {
+            "type": "string",
+            "default": "none",
+            "enum": ["none", "edid"]
+          },
+          "sdr_gamut": {
+            "type": "string",
+            "default": "native",
+            "enum": ["native", "srgb"]
+          },
           "direct_scanout": { "type": "boolean", "default": true },
           "enabled": { "type": "boolean", "default": true },
           "focus_at_startup": { "type": "boolean", "default": false },

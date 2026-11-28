@@ -16,25 +16,25 @@
   # NOTE: can combined with tmTheme (sublime colorshceme file) for preview code highlight
   # highlight = "path/to/tmTheme"
 
-  cwd = { fg = "#494D56" }
+  cwd = { fg = "#BCC4C9" }
 
   # Find
-  find_keyword  = { fg = "#1A1D23", bg = "#bf68d9", bold = true }
-  find_position = { fg = "#ffe0cd", bg = "#26343F", bold = true }
+  find_keyword  = { fg = "#1A1D23", bg = "#48B0BD", bold = true }
+  find_position = { fg = "#4FA6ED", bg = "#26343F", bold = true }
 
   # Marker
   marker_copied   = { fg = "#8ebd6b", bg = "#8ebd6b" }
   marker_cut      = { fg = "#e55561", bg = "#e55561" }
   marker_marked   = { fg = "#CC83E3", bg = "#CC83E3" }
-  marker_selected = { fg = "#ffe0cd", bg = "#ffe0cd" }
+  marker_selected = { fg = "#4FA6ED", bg = "#4FA6ED" }
   marker_symbol   = "│"
 
   # Count
   count_copied   = { fg = "#080A0E", bg = "#8ebd6b" }
   count_cut      = { fg = "#080A0E", bg = "#e55561" }
-  count_selected = { fg = "#080A0E", bg = "#ffe0cd" }
+  count_selected = { fg = "#080A0E", bg = "#4FA6ED" }
   # Border
-  border_style   = { fg = "#3A3E47" }
+  border_style   = { fg = "#BCC4C9" }
   border_symbol  = "│"
 
   # : }}}
@@ -53,8 +53,8 @@
 
 [tabs]
   # Tab
-  active   = { fg = "#ffe0cd", bg = "#1A1D23" }
-  inactive = { fg = "#494D56", bg = "#111317" }
+  active   = { fg = "#4FA6ED", bg = "#1A1D23" }
+  inactive = { fg = "#BCC4C9", bg = "#111317" }
 
   # Separator
   sep_inner = { open = "", close = "" }
@@ -64,7 +64,7 @@
 
 [mode]
   normal_alt  = { fg = "#BCC4C9", bg = "#080A0E" }
-  normal_main = { fg = "#1A1D23", bg = "#ffe0cd", bold = true }
+  normal_main = { fg = "#1A1D23", bg = "#4FA6ED", bold = true }
   # Select mode
   select_alt  = { fg = "#BCC4C9", bg = "#080A0E" }
   select_main = { fg = "#1A1D23", bg = "#CC83E3", bold = true }
@@ -95,63 +95,63 @@
 
 [pick]
   active   = { fg = "#9B9FA9", bg = "#26343F" }
-  border   = { fg = "#494D56" }
+  border   = { fg = "#BCC4C9" }
   inactive = { fg = "#9B9FA9" }
 
 # : }}}
 # Input
 [input]
-  border   = { fg = "#ffe0cd" }
+  border   = { fg = "#4FA6ED" }
   selected = { bg = "#26343F" }
-  title    = { fg = "#ffe0cd" }
+  title    = { fg = "#4FA6ED" }
   value    = { fg = "#BCC4C9" }
 
   # : Confirm {{{
 
 [confirm]
   body       = {}
-  border     = { fg = "#ffe0cd" }
+  border     = { fg = "#4FA6ED" }
   btn_labels = ["  [Y]es  ", "  (N)o  "]
   btn_no     = {}
   btn_yes    = { reversed = true }
-  list       = { fg = "#ffe0cd" }
-  title      = { fg = "#ffe0cd" }
+  list       = { fg = "#4FA6ED" }
+  title      = { fg = "#4FA6ED" }
 
 # : }}}
 # Completion
 [completion]
   active   = { fg = "#9B9FA9", bg = "#26343F" }
-  border   = { fg = "#ffe0cd" }
-  inactive = { fg = "#494D56" }
+  border   = { fg = "#4FA6ED" }
+  inactive = { fg = "#BCC4C9" }
 
 # Tasks
 [tasks]
-  border  = { fg = "#3A3E47" }
+  border  = { fg = "#BCC4C9" }
   hovered = { fg = "#9B9FA9", bg = "#26343F" }
-  title   = { fg = "#ffe0cd" }
+  title   = { fg = "#4FA6ED" }
 
 # Which
 [which]
-  border          = { fg = "#3A3E47" }
+  border          = { fg = "#BCC4C9" }
   cand            = { fg = "#48b0bd" }
   cols            = 2
   desc            = { fg = "#bf68d9" }
   mask            = { bg = "reset" }
-  rest            = { fg = "#3A3E47" }
+  rest            = { fg = "#BCC4C9" }
   separator       = "  "
-  separator_style = { fg = "#3A3E47" }
+  separator_style = { fg = "#BCC4C9" }
 
 [spot]
-  border   = { fg = "#ffe0cd" }
-  title    = { fg = "#ffe0cd" }
+  border   = { fg = "#4FA6ED" }
+  title    = { fg = "#4FA6ED" }
   # Table
-  tbl_cell = { fg = "#ffe0cd", reversed = true }
-  tbl_col  = { fg = "#ffe0cd" }
+  tbl_cell = { fg = "#4FA6ED", reversed = true }
+  tbl_col  = { fg = "#4FA6ED" }
 
 # Notify
 [notify]
   title_error = { fg = "#e55561" }
-  title_info  = { fg = "#ffe0cd" }
+  title_info  = { fg = "#4FA6ED" }
   title_warn  = { fg = "#e2b86b" }
   # Icons
   icon_error  = ""
@@ -161,7 +161,7 @@
 # Help
 [help]
   # footer  = { fg = "#9B9FA9", bg = "#1A1D23" }
-  border  = { fg = "#ffe0cd" }
+  border  = { fg = "#4FA6ED" }
   chord   = { fg = "cyan" }
   action  = {}
   hovered = { bg = "#26343F" }
@@ -201,43 +201,43 @@
     { url = "*/", is = "dummy", bg = "red" },
 
     # Fallback
-    { url = "*/", fg = "#ffe0cd" },
+    { url = "*/", fg = "#4FA6ED" },
   ]
 
 [icon]
   dirs = [
-    { name = ".config", text = "", fg = "#ffe0cd" },
-    { name = ".git", text = "", fg = "#ffe0cd" },
-    { name = "git", text = "", fg = "#ffe0cd" },
-    { name = ".github", text = "", fg = "#ffe0cd" },
-    { name = ".npm", text = "", fg = "#ffe0cd" },
-    { name = "Desktop", text = "", fg = "#ffe0cd" },
-    { name = "Development", text = "", fg = "#ffe0cd" },
-    { name = "Documents", text = "", fg = "#ffe0cd" },
-    { name = "Downloads", text = "", fg = "#ffe0cd" },
-    { name = "Library", text = "", fg = "#ffe0cd" },
-    { name = "Movies", text = "", fg = "#ffe0cd" },
-    { name = "Music", text = "", fg = "#ffe0cd" },
-    { name = "Pictures", text = "", fg = "#ffe0cd" },
-    { name = "Public", text = "", fg = "#ffe0cd" },
-    { name = "Videos", text = "", fg = "#ffe0cd" },
+    { name = ".config", text = "", fg = "#4FA6ED" },
+    { name = ".git", text = "", fg = "#4FA6ED" },
+    { name = "git", text = "", fg = "#4FA6ED" },
+    { name = ".github", text = "", fg = "#4FA6ED" },
+    { name = ".npm", text = "", fg = "#4FA6ED" },
+    { name = "Desktop", text = "", fg = "#4FA6ED" },
+    { name = "Development", text = "", fg = "#4FA6ED" },
+    { name = "Documents", text = "", fg = "#4FA6ED" },
+    { name = "Downloads", text = "", fg = "#4FA6ED" },
+    { name = "Library", text = "", fg = "#4FA6ED" },
+    { name = "Movies", text = "", fg = "#4FA6ED" },
+    { name = "Music", text = "", fg = "#4FA6ED" },
+    { name = "Pictures", text = "", fg = "#4FA6ED" },
+    { name = "Public", text = "", fg = "#4FA6ED" },
+    { name = "Videos", text = "", fg = "#4FA6ED" },
   ]
 
   conds = [
     # Special files
-    { if = "orphan", text = "", fg = "#ffe0cd" },
-    { if = "link", text = "", fg = "#ffe0cd" },
-    { if = "block", text = "", fg = "#ffe0cd" },
-    { if = "char", text = "", fg = "#ffe0cd" },
-    { if = "fifo", text = "", fg = "#ffe0cd" },
-    { if = "sock", text = "", fg = "#ffe0cd" },
-    { if = "sticky", text = "", fg = "#ffe0cd" },
-    { if = "dummy", text = "", fg = "#ffe0cd" },
+    { if = "orphan", text = "", fg = "#4FA6ED" },
+    { if = "link", text = "", fg = "#4FA6ED" },
+    { if = "block", text = "", fg = "#4FA6ED" },
+    { if = "char", text = "", fg = "#4FA6ED" },
+    { if = "fifo", text = "", fg = "#4FA6ED" },
+    { if = "sock", text = "", fg = "#4FA6ED" },
+    { if = "sticky", text = "", fg = "#4FA6ED" },
+    { if = "dummy", text = "", fg = "#4FA6ED" },
 
     # Fallback
-    { if = "dir", text = "", fg = "#ffe0cd" },
-    { if = "exec", text = "", fg = "#ffe0cd" },
-    { if = "!dir", text = "", fg = "#ffe0cd" },
+    { if = "dir", text = "", fg = "#4FA6ED" },
+    { if = "exec", text = "", fg = "#4FA6ED" },
+    { if = "!dir", text = "", fg = "#4FA6ED" },
   ]
 
 [flavor]

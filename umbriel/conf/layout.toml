@@ -1,11 +1,13 @@
+#:schema ../umbriel.schema.v5.json
+
 [layout]
   mode                 = "scrolling"
   gap                  = 6
-  extent_presets       = [0.333, 0.5, 1]
+  extent_presets       = [0.5, 1]
   new_exits_fullscreen = [
 
-  ]                                       # "tiled", "floating", "pinned", "all", or an array such as ["tiled", "floating"]
-  client_maximize      = "column"         # or "edges"
+  ]                                   # "tiled", "floating", "pinned", "all", or an array such as ["tiled", "floating"]
+  client_maximize      = "column"     # or "edges"
 
   # [layout.struts]
   #   left   = 5
@@ -25,25 +27,10 @@
     new_toward_cursor = false
 
 [[workspace]]
-  name   = "Term"
-  output = "DP-1"
+  name = "Term"
 
 [[workspace]]
-  name   = "File"
-  output = "DP-1"
+  name = "Browser"
 
 [[workspace]]
-  name   = "Browser"
-  output = "DP-2"
-
-[[workspace]]
-  name   = "Chat"
-  output = "DP-2"
-
-[[workspace]]
-  name   = "EBook"
-  output = "DP-2"
-
-[[workspace]]
-  name   = "Game"
-  output = "DP-2"
+  name = "File"

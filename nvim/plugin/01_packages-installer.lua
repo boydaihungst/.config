@@ -10,7 +10,7 @@ local ensure_installed_pkg = {
   "lua-language-server",
   "marksman",
   vim.fn.executable "dotnet" == 1 and "msbuild_project_tools_server" or nil,
-  "roslyn",
+  "roslyn-language-server",
   "sqls",
   "tombi",
   "vtsls",

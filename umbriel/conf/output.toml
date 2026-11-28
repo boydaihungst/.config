@@ -11,13 +11,14 @@
   vrr               = "disabled"
   position          = [2560, 1440]
   hdr               = "auto"
-  sdr_transfer      = "srgb"           # Or "srgb" for piecewise SDR decoding in HDR.
+  sdr_transfer      = "srgb"                                                       # Or "srgb" for piecewise SDR decoding in HDR.
   sdr_white         = 203
   bit_depth         = 10
   focus_at_startup  = false
   min_workspaces    = 1
   cyclic_workspaces = true
-  # icc = "/home/huyhoang/.config/sway/scripts/color_profiles/TPLCD_2039_Default.icm",
+  color_profile     = "~/.config/color/icc/devices/display/TPLCD_2039_Native.icm"
+  sdr_gamut         = "srgb"
 
 [output."AOC Q27G4ZDP AWBS39A000221"]
   mode              = "2560x1440@240"
@@ -25,14 +26,15 @@
   position          = [0, 0]
   vrr               = "disabled"
   hdr               = "auto"
-  sdr_transfer      = "srgb"            # Or "srgb" for piecewise SDR decoding in HDR.
+  sdr_transfer      = "srgb"                                              # Or "srgb" for piecewise SDR decoding in HDR.
   sdr_white         = 203
-  workspaces        = ["Term", "File"]
+  workspaces        = ["Term", "Browser", "File"]
   # min_workspaces    = 1
   bit_depth         = 10
   focus_at_startup  = true
   cyclic_workspaces = true
-  # icc = "/home/huyhoang/.config/sway/scripts/color_profiles/Q27G4ZDP.icm",
+  color_profile     = "~/.config/color/icc/devices/display/Q27G4ZDP.icm"
+  sdr_gamut         = "srgb"
 
 [output."AOC Q27G42ZE 1322131231233"]
   mode              = "2560x1440@240"
@@ -40,14 +42,15 @@
   position          = [2560, 0]
   vrr               = "disabled"
   hdr               = "off"
-  sdr_transfer      = "srgb"                                # Or "srgb" for piecewise SDR decoding in HDR.
+  sdr_transfer      = "srgb"                                              # Or "srgb" for piecewise SDR decoding in HDR.
   sdr_white         = 203
   bit_depth         = 8
   focus_at_startup  = false
-  workspaces        = ["Browser", "Chat", "EBook", "Game"]
+  workspaces        = ["Browser"]
   # min_workspaces    = 1
   cyclic_workspaces = true
-  # icc = "/home/huyhoang/.config/sway/scripts/color_profiles/Q27G42ZE.icm",
+  color_profile     = "~/.config/color/icc/devices/display/Q27G42ZE.icm"
+  sdr_gamut         = "srgb"
 
 [output."Samsung Electric Company SAMSUNG 0x16780800"]
   mode              = "1920x1080@60"

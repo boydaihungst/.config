@@ -1,7 +1,7 @@
 # @fish-lsp-disable 2002
 if status is-interactive
-
 end
+set -g fish_color_autosuggestion '#BCC4C9'
 # Emulates vim's cursor shape behavior
 # Set the normal and visual mode cursors to a block
 set fish_cursor_default block

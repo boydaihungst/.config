@@ -21,9 +21,6 @@ later(function()
     end,
   }
 
-  vim.api.nvim_set_hl(0, "HlSearchLens", { link = "CurSearch" })
-  vim.api.nvim_set_hl(0, "HlSearchLensNear", { link = "Search" })
-
   local function n_with_hlslens(char)
     local count = vim.v.count1
     local ok, _ = pcall(function() vim.cmd(("normal! %d%s"):format(count, char)) end)

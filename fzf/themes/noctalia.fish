@@ -1,19 +1,19 @@
 set -l fzf_theme_opts "\
---color=bg+:#000000
---color=bg:#000000
---color=spinner:#e9f2fd
---color=hl:#ff9290
---color=fg:#e9f2fd
---color=header:#ff9290
---color=info:#ffe0cd
---color=pointer:#e9f2fd
---color=marker:#e9f2fd
---color=fg+:#e9f2fd
---color=prompt:#ffe0cd
---color=hl+:#ff9290
---color=selected-bg:#000000
---color=border:#00223f
---color=label:#e9f2fd"
+--color=bg+:#26343f
+--color=bg:#080a0e
+--color=spinner:#ffffff
+--color=hl:#e55561
+--color=fg:#bcc4c9
+--color=header:#e55561
+--color=info:#4fa6ed
+--color=pointer:#ffffff
+--color=marker:#bcc4c9
+--color=fg+:#bcc4c9
+--color=prompt:#4fa6ed
+--color=hl+:#e55561
+--color=selected-bg:#080a0e
+--color=border:#4fa6ed
+--color=label:#bcc4c9"
 
 if set -q FZF_DEFAULT_OPTS[1]; and test -n "$FZF_DEFAULT_OPTS"
     set -Ux FZF_DEFAULT_OPTS "$FZF_DEFAULT_OPTS

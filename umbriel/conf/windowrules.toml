@@ -28,6 +28,7 @@
 [[window_rule]]
   match.is_floating = true
   blur_optimized    = false
+  default_focused   = true
 
 [[window_rule]]
   match.app_id          = "^dev.noctalia.Noctalia$"
@@ -62,41 +63,35 @@
   match.is_alone   = true
   default_maximize = true
 
-# DP-1 / Workspace 1 - Terminals
 [[window_rule]]
   match.app_id      = "^(btop|htop|kitty|lvim|vim|nvim|org\\.wezfurlong\\.wezterm|com\\.mitchellh\\.ghostty)$"
-  default_output    = "DP-1"
-  default_workspace = "Term"
+  # default_output    = "DP-1"
+  default_workspace = 1
 
-# DP-1 / Workspace 3 - File managers
-[[window_rule]]
-  match.app_id      = "^(thunar|ranger|lfcd|lf|vifm|yazi)$"
-  default_output    = "DP-1"
-  default_workspace = "File"
-
-# DP-2 / Workspace 1 - Browsers
 [[window_rule]]
   match.app_id      = "^(waterfox-default|waterfox|firefox|firefox-default|vivaldi|vivaldi-stable)$"
-  default_output    = "DP-2"
-  default_workspace = "Browser"
+  # default_output    = "DP-1"
+  default_workspace = 2
 
-# DP-2 / Workspace 2 - Communication / Graphics
+[[window_rule]]
+  match.app_id      = "^(thunar|ranger|lfcd|lf|vifm|yazi)$"
+  # default_output    = "DP-1"
+  default_workspace = 3
+
 [[window_rule]]
   match.app_id      = "^(org\\.telegram\\.desktop|pidgin|discord|blender|gimp|org\\.inkscape\\.Inkscape)$"
-  default_output    = "DP-2"
-  default_workspace = "Chat"
+  # default_output    = "DP-2"
+  default_workspace = 4
 
-# DP-2 / Workspace 3 - Calibre
 [[window_rule]]
   match.app_id      = "^(calibre-ebook-viewer|calibre|calibre-gui)$"
-  default_output    = "DP-2"
-  default_workspace = "EBook"
+  # default_output    = "DP-1"
+  default_workspace = 5
 
-# DP-2 / Workspace 4 - Gaming
 [[window_rule]]
   match.app_id      = "^(bottles|steam|lutris|steam_app_[0-9]+)$"
-  default_output    = "DP-2"
-  default_workspace = "Game"
+  # default_output    = "DP-2"
+  default_workspace = 6
 
   # -----------------------------------------------------------------------------
   # Floating applications
@@ -343,8 +338,9 @@
   blur              = false
 
 [[window_rule]]
-  match.app_id  = "^(mpv|com\\.github\\.iwalton3\\.jellyfin-mpv-shim)$"
-  border_effect = "off"
+  match.app_id     = "^(mpv|com\\.github\\.iwalton3\\.jellyfin-mpv-shim)$"
+  border_effect    = "off"
+  default_maximize = true
 
   # -----------------------------------------------------------------------------
   # Application workspace assignments

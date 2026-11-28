@@ -39,7 +39,7 @@
   "Mod+Shift+S" = { action = "spawn noctalia msg screenshot-region", allow_when_locked = true, repeat = false }
 
   # Power profiles
-  "Mod+Shift+P" = { action = "spawn ~/.config/hypr/scripts/power-profiles", allow_when_locked = true, repeat = false }
+  "Mod+Shift+P" = { action = "spawn ~/.config/umbriel/script/power-profiles", allow_when_locked = true, repeat = false }
 
   # Clipboard
   "Mod+C" = { action = "spawn noctalia msg panel-toggle clipboard", repeat = false }
@@ -127,21 +127,21 @@
   # "Mod+Ctrl+W" = "workspace-move-to-output current WEB --output DP-1"
   "Mod+Tab"       = "workspace-next"
   "Mod+Shift+Tab" = "workspace-previous"
-  "Mod+1"         = "workspace-switch Term"
-  "Mod+2"         = "workspace-switch Browser"
-  "Mod+3"         = "workspace-switch File"
-  "Mod+4"         = "workspace-switch Chat"
-  "Mod+5"         = "workspace-switch EBook"
-  "Mod+6"         = "workspace-switch Game"
+  "Mod+1"         = "workspace-switch 1"
+  "Mod+2"         = "workspace-switch 2"
+  "Mod+3"         = "workspace-switch 3"
+  "Mod+4"         = "workspace-switch 4"
+  "Mod+5"         = "workspace-switch 5"
+  "Mod+6"         = "workspace-switch 6"
   "Mod+7"         = "workspace-switch 7"
   "Mod+8"         = "workspace-switch 8"
   "Mod+9"         = "workspace-switch 9"
-  "Mod+Shift+1"   = "window-move-to-workspace-silent Term"
-  "Mod+Shift+2"   = "window-move-to-workspace-silent Browser"
-  "Mod+Shift+3"   = "window-move-to-workspace-silent File"
-  "Mod+Shift+4"   = "window-move-to-workspace-silent Chat"
-  "Mod+Shift+5"   = "window-move-to-workspace-silent EBook"
-  "Mod+Shift+6"   = "window-move-to-workspace-silent Game"
+  "Mod+Shift+1"   = "window-move-to-workspace-silent 1"
+  "Mod+Shift+2"   = "window-move-to-workspace-silent 2"
+  "Mod+Shift+3"   = "window-move-to-workspace-silent 3"
+  "Mod+Shift+4"   = "window-move-to-workspace-silent 4"
+  "Mod+Shift+5"   = "window-move-to-workspace-silent 5"
+  "Mod+Shift+6"   = "window-move-to-workspace-silent 6"
   "Mod+Shift+7"   = "window-move-to-workspace-silent 7"
   "Mod+Shift+8"   = "window-move-to-workspace-silent 8"
   "Mod+Shift+9"   = "window-move-to-workspace-silent 9"

@@ -42,8 +42,8 @@ now(function()
       base00 = "#000000", -- base (background)
       base01 = "#000000", -- tool / float / prompt
       base02 = "#26343F", -- inactive_base, tab, status bg, visual selection
-      base03 = "#3A3E47", -- split / subtle fg, inactive line number
-      base04 = "#ADB0BB", -- active line number
+      base03 = "#BCC4C9", -- split / subtle fg, inactive line number
+      base04 = "#FFFFFF", -- active line number
       base05 = "#BCC4C9", -- main text
       base06 = "#3A3E47", -- dimmed fg for mini jump2d
       base07 = "#FFFFFF", -- brightest fg (fallback)
@@ -65,20 +65,68 @@ now(function()
   }
   local hi = function(group, opts) vim.api.nvim_set_hl(0, group, opts) end
   Config.extend_hl("Comment", { italic = true })
-  Config.extend_hl("StatusLine", { bg = "NONE" })
-  Config.extend_hl("WinSeparator", { bg = "#000000", fg = "#BCC4C9" })
+  Config.extend_hl("StatusLine", { fg = "#BCC4C9", bg = "NONE" })
+  Config.extend_hl("WinSeparator", { link = "FloatBorder" })
   Config.extend_hl("FloatBorder", { bg = "#000000", fg = "#BCC4C9" })
-  Config.extend_hl("Folded", { bg = "#282C34", fg = "#BCC4C9" })
-  Config.extend_hl("Search", { fg = "#111317", bg = "#4fa6ed" })
-  Config.extend_hl("CurSearch", { fg = "#111317", bg = "#5C88B0" })
+  Config.extend_hl("Folded", { bg = "NONE", fg = "#d29922" })
+  Config.extend_hl("Search", { fg = "#26343F", bg = "#5C88B0", underdouble = true })
+  Config.extend_hl("CurSearch", { fg = "#111317", bg = "#48B0BD" })
   hi("IncSearch", { link = "Search" })
   -- hi('CurSearch', { link = 'Search' })
   hi("CursorLine", { bg = "#1E222A" })
   hi("CursorColumn", { bg = "#1E222A" })
   hi("NonText", { fg = "#3A3E47" })
-  hi("TreesitterContext", { link = "CursorLine" })
-  hi("WinBar", { fg = "#797D87" })
+  -- hi("TreesitterContext", { link = "CursorLine" })
+  hi("WinBar", { fg = "#FFFFFF" })
   hi("SignColumn", { bg = "#000000", fg = "#BCC4C9" })
+  -- nvim-hlslens
+  hi("HlSearchLens", { link = "Search", underdouble = false })
+  hi("HlSearchLensNear", { link = "CurSearch", underdouble = false })
+
+  -- vim visual multi
+  hi("VM_Cursor", { link = "Cursor" })
+  hi("VM_mono", { link = "Cursor" })
+
+  -- grug-far
+  hi("GrugFarResultsMatch", { link = "Search" })
+
+  Config.extend_hl("MiniJump2dSpot", { fg = "#4FA6ED", bg = "#202c36" })
+  Config.extend_hl("MiniJump2dSpotUnique", { fg = "#d29922", bg = "#202c36" })
+  Config.extend_hl("MiniJump2dSpotAhead", { fg = "#8EBD6B", bg = "#202c36" })
+  Config.extend_hl("MiniJump2dDim", { italic = false, bg = "#202c36" })
+
+  hi("MiniStatuslineModeNormal", { bg = "#4FA6ED", fg = "#111317", bold = true })
+  hi("MiniStatuslineModeInsert", { bg = "#8EBD6B", fg = "#111317", bold = true })
+  hi("MiniStatuslineModeVisual", { bg = "#BF68D9", fg = "#111317", bold = true })
+  hi("MiniStatuslineModeCommand", { bg = "#E2B86B", fg = "#111317", bold = true })
+  hi("MiniStatuslineModeReplace", { bg = "#E55561", fg = "#111317", bold = true })
+  hi("MiniStatuslineModeOther", { link = "MiniStatuslineModeInsert" })
+  hi("MiniStatuslineModeSeparator2", { bg = "#202c36", fg = "#BCC4C9" })
+  hi("MiniStatuslineModeSeparator3", { fg = "#202c36", bg = "NONE" })
+  hi("MiniStatuslineFilename", { bg = "#202c36", fg = "#BCC4C9" })
+  hi("MiniStatuslineGit", { link = "MiniStatusline" })
+  hi("MiniStatuslineSearch", { link = "Search" })
+  hi("MiniStatuslineLocation", { bg = "NONE" })
+  hi("MiniStatuslineDevinfo", { link = "MiniStatusline" })
+  hi("MiniStatuslineExtras", { fg = "#E2B86B", bold = true })
+
+  Config.extend_hl("MiniTablineCurrent", { bold = true, fg = "#4FA6ED" })
+  Config.extend_hl("MiniTablineVisible", { bold = false, fg = "#4FA6ED" })
+  Config.extend_hl("MiniTablineHidden", { bold = false, fg = "#BCC4C9" })
+  local MiniTablineCurrent = Config.get_hlgroup "MiniTablineCurrent"
+  local MiniTablineHidden = Config.get_hlgroup "MiniTablineHidden"
+  local MiniTablineVisible = Config.get_hlgroup "MiniTablineVisible"
+
+  Config.extend_hl(
+    "MiniTablineModifiedCurrent",
+    { bold = false, bg = MiniTablineCurrent.bg, fg = MiniTablineCurrent.fg }
+  )
+  Config.extend_hl(
+    "MiniTablineModifiedVisible",
+    { bold = false, bg = MiniTablineVisible.bg, fg = MiniTablineVisible.fg }
+  )
+  Config.extend_hl("MiniTablineModifiedHidden", { bold = false, bg = MiniTablineHidden.bg, fg = MiniTablineHidden.fg })
+  -- vim.api.nvim_set_hl(0, 'MiniTablineTrunc', { fg = '#BCC4C9', bg = 'NONE', italic = true, bold = true })
 end)
 
 -- You can try these other 'mini.hues'-based color schemes (uncomment with `gcc`):
@@ -633,43 +681,11 @@ now(function()
       end,
     },
   }
-  vim.api.nvim_set_hl(0, "MiniStatuslineModeNormal", { bg = "#4FA6ED", fg = "#111317", bold = true })
-  vim.api.nvim_set_hl(0, "MiniStatuslineModeInsert", { bg = "#8EBD6B", fg = "#111317", bold = true })
-  vim.api.nvim_set_hl(0, "MiniStatuslineModeVisual", { bg = "#BF68D9", fg = "#111317", bold = true })
-  vim.api.nvim_set_hl(0, "MiniStatuslineModeCommand", { bg = "#E2B86B", fg = "#111317", bold = true })
-  vim.api.nvim_set_hl(0, "MiniStatuslineModeReplace", { bg = "#E55561", fg = "#111317", bold = true })
-  vim.api.nvim_set_hl(0, "MiniStatuslineModeOther", { link = "MiniStatuslineModeInsert" })
-  vim.api.nvim_set_hl(0, "MiniStatuslineModeSeparator2", { bg = "#202c36", fg = "#BCC4C9" })
-  vim.api.nvim_set_hl(0, "MiniStatuslineModeSeparator3", { fg = "#202c36", bg = "NONE" })
-  vim.api.nvim_set_hl(0, "MiniStatuslineFilename", { bg = "#202c36", fg = "#BCC4C9" })
-  vim.api.nvim_set_hl(0, "MiniStatuslineGit", { fg = "#696C76" })
-  vim.api.nvim_set_hl(0, "MiniStatuslineSearch", { link = "Search" })
-  vim.api.nvim_set_hl(0, "MiniStatuslineLocation", { bg = "NONE" })
-  Config.extend_hl("MiniStatuslineDevinfo", { bg = "NONE" })
-  vim.api.nvim_set_hl(0, "MiniStatuslineExtras", { fg = "#E2B86B", bold = true })
 end)
 
 -- Tabline. Sets `:h 'tabline'` to show all listed buffers in a line at the top.
 -- Buffers are ordered as they were created. Navigate with `[b` and `]b`.
 now(function()
-  Config.extend_hl("MiniTablineCurrent", { bold = false, fg = "#4FA6ED" })
-  Config.extend_hl("MiniTablineVisible", { bold = false, fg = "#4FA6ED" })
-  Config.extend_hl("MiniTablineHidden", { bold = false, fg = "#696C76" })
-  local MiniTablineCurrent = Config.get_hlgroup "MiniTablineCurrent"
-  local MiniTablineHidden = Config.get_hlgroup "MiniTablineHidden"
-  local MiniTablineVisible = Config.get_hlgroup "MiniTablineVisible"
-
-  Config.extend_hl(
-    "MiniTablineModifiedCurrent",
-    { bold = false, bg = MiniTablineCurrent.bg, fg = MiniTablineCurrent.fg }
-  )
-  Config.extend_hl(
-    "MiniTablineModifiedVisible",
-    { bold = false, bg = MiniTablineVisible.bg, fg = MiniTablineVisible.fg }
-  )
-  Config.extend_hl("MiniTablineModifiedHidden", { bold = false, bg = MiniTablineHidden.bg, fg = MiniTablineHidden.fg })
-  -- vim.api.nvim_set_hl(0, 'MiniTablineTrunc', { fg = '#BCC4C9', bg = 'NONE', italic = true, bold = true })
-
   require("mini.tabline").setup {
     format = function(buf_id, label)
       local suffix = vim.bo[buf_id].modified and " " or ""
@@ -1592,8 +1608,6 @@ later(function()
   }
 end)
 
-vim.api.nvim_set_hl(0, "MiniJump2dSpot", { fg = "#cc9057" })
-vim.api.nvim_set_hl(0, "MiniJump2dSpotUnique", { fg = "#8ebd6b" })
 -- Special key mappings. Provides helpers to map:
 -- - Multi-step actions. Apply action 1 if condition is met; else apply
 --   action 2 if condition is met; etc.

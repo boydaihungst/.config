@@ -23,7 +23,7 @@
     style            = "titles"
     position         = "top"
     height           = 24
-    font             = "Hack Nerd Font 12"
+    font             = "Hack Nerd Font 16"
     padding          = 8
     tab_gap          = 2
     gap              = -1

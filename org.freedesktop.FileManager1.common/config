@@ -1,1 +1,2 @@
 cmd=$XDG_CONFIG_HOME/org.freedesktop.FileManager1.common/yazi-wrapper.sh
+TERMCMD=

@@ -7,7 +7,7 @@
 
 [general]
   autostart = [
-    "noctalia",
+    # "noctalia", -> use user systemd noctalia.service
     "shikane --config ~/.config/shikane/config_umbriel.toml --timeout 2"
   ]
 
@@ -17,7 +17,7 @@
   xwayland                   = true
   mod_key                    = "Super"
   # Sharp X11 apps and games on scaled outputs; they see physical resolutions.
-  xwayland_native_resolution = true
+  xwayland_native_resolution = false
   # Umbriel announces the X11 interface scale and cursor theme through XSETTINGS.
   # Turn this off to run your own manager, such as xsettingsd.
   xwayland_xsettings         = true

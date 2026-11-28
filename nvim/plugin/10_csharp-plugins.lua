@@ -45,16 +45,16 @@ later(function()
   add {
     -- "https://github.com/Decodetalkers/csharpls-extended-lsp.nvim",
     "https://github.com/GustavEikaas/easy-dotnet.nvim",
-    "https://github.com/seblyng/roslyn.nvim",
+    -- "https://github.com/seblyng/roslyn.nvim",
     { src = "https://github.com/saghen/blink.cmp", version = vim.version.range "1.x" },
     "https://github.com/nvim-lua/plenary.nvim",
     "https://github.com/mfussenegger/nvim-dap",
     "https://github.com/Nsidorenco/neotest-vstest",
   }
 
-  require("roslyn").setup {
-    silent = true,
-  }
+  -- require("roslyn").setup {
+  --   silent = true,
+  -- }
   require("easy-dotnet").setup {
     managed_terminal = {
       auto_hide = true, -- auto hides terminal if exit code is 0
@@ -63,12 +63,12 @@ later(function()
     -- Optional configuration for external terminals (matches nvim-dap structure)
     external_terminal = nil,
     lsp = {
-      enabled = false, -- we use c_sharp_ls or roslyn instead
-      set_fold_expr = false,
+      enabled = true, -- we use c_sharp_ls or roslyn instead
+      set_fold_expr = true,
       preload_roslyn = true, -- Start loading roslyn before any buffer is opened
       roslynator_enabled = true, -- Automatically enable roslynator analyzer
       easy_dotnet_analyzer_enabled = true, -- Enable roslyn analyzer from easy-dotnet-server
-      restart_roslyn_on_branch_change = false, -- Restart Roslyn when Git HEAD changes
+      restart_roslyn_on_branch_change = true, -- Restart Roslyn when Git HEAD changes
       auto_refresh_codelens = true,
       suggest_updates = true, -- Periodically suggest roslyn-language-server updates
       analyzer_assemblies = {}, -- Any additional roslyn analyzers you might use like SonarAnalyzer.CSharp

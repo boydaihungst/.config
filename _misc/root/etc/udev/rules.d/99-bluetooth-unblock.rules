@@ -1,1 +1,3 @@
 SUBSYSTEM=="rfkill", ATTR{type}=="bluetooth", ATTR{state}="1"
+# Temporary fix when it doesn't recognized vendor and product ids
+SUBSYSTEM=="hid", KERNELS=="0005:0000:0000.*", ATTRS{id/vendor}=="0000", ATTR{id/vendor}="37d7", ATTR{id/product}="1002"

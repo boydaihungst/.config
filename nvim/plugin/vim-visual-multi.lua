@@ -24,8 +24,6 @@ later(function()
   vim.g.VM_highlight_matches = ""
 
   add { "https://github.com/mg979/vim-visual-multi" }
-  vim.api.nvim_set_hl(0, "VM_Cursor", { link = "Cursor" })
-  vim.api.nvim_set_hl(0, "VM_mono", { link = "Cursor" })
   Config.new_autocmd("User", "visual_multi_mappings", function()
     -- Remap p and P to paste (from + or * register) because `opt.clipboard = "unnamedplus"`
     -- Source: https://github.com/mg979/vim-visual-multi/issues/116

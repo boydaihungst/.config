@@ -134,7 +134,7 @@
   "fanCurveProfiles": [
     {
       "id": "default",
-      "name": "Defaul",
+      "name": "默认",
       "curve": [
         {
           "temperature": 30,
@@ -209,6 +209,7 @@
   ],
   "activeFanCurveProfileId": "default",
   "gearLight": false,
+  "suspendTurnOff": false,
   "powerOnStart": true,
   "windowsAutoStart": false,
   "disableSystemTray": false,
@@ -227,7 +228,7 @@
   "gpuSensor": "auto",
   "windowBlur": "auto",
   "configPath": "/home/huyhoang/.config/thrm/config.json",
-  "manualGear": "静音",
+  "manualGear": "标准",
   "manualLevel": "中",
   "debugMode": false,
   "guiMonitoring": true,
@@ -250,7 +251,7 @@
   "smartControl": {
     "enabled": true,
     "learning": true,
-    "learningBias": "cooling",
+    "learningBias": "balanced",
     "filterTransientSpike": true,
     "targetTemp": 68,
     "aggressiveness": 5,
@@ -268,16 +269,16 @@
     "learnedOffsets": [
       0,
       0,
-      0,
-      1,
-      2,
-      8,
-      34,
-      77,
-      129,
-      184,
-      237,
-      134,
+      -95,
+      -191,
+      -267,
+      -275,
+      -260,
+      -243,
+      -183,
+      -83,
+      15,
+      44,
       0,
       0,
       0,
@@ -288,16 +289,16 @@
       "default": [
         0,
         0,
-        0,
-        1,
-        2,
-        8,
-        34,
-        77,
-        129,
-        184,
-        237,
-        134,
+        -95,
+        -191,
+        -267,
+        -275,
+        -260,
+        -243,
+        -183,
+        -83,
+        15,
+        44,
         0,
         0,
         0,
@@ -309,7 +310,7 @@
       "default": 68
     },
     "learningBiasByProfile": {
-      "default": "cooling"
+      "default": "balanced"
     },
     "learnedOffsetsHeat": [
       0,
@@ -367,7 +368,7 @@
       0,
       0
     ],
-    "noiseProfile": null,
+    "noiseProfile": [],
     "noiseProfileUpdatedAt": 0
   },
   "coolingBenefit": {},
@@ -406,6 +407,6 @@
         "preset": 3
       }
     ],
-    "smartTempHysteresis": 0
+    "smartTempHysteresis": 2
   }
 }
