@@ -5,6 +5,7 @@ Wants=bluetooth.target
 
 [Service]
 Type=simple
+ExecStartPre=-/usr/bin/killall thrm-core
 ExecStart=/home/huyhoang/.local/bin/thrm-core --autostart
 Restart=on-failure
 RestartSec=5
