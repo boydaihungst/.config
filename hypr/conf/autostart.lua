@@ -21,6 +21,10 @@ hl.on("hyprland.start", function()
   if check_cli_app("shikane") then
     hl.exec_cmd("shikane --config ~/.config/shikane/config_hyprland.toml")
   end
+  if check_cli_app("hyprpm") then
+    hl.exec_cmd("hyprpm reload -n")
+  end
+
   -- change font to Hack Nerd Font for gtk apps
   -- if check_cli_app("gsettings") then
   --   hl.exec_cmd("gsettings set org.gnome.desktop.interface font-name 'Hack Nerd Font 16'")

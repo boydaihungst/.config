@@ -25,6 +25,7 @@ local window_rules = {
     rounding = 0,
     no_shadow = true,
     match = {
+      float = false,
       workspace = "f[1]",
     },
   },

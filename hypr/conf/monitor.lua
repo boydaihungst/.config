@@ -26,7 +26,7 @@ hl.monitor({
   scale = 1.33,
   position = "auto-right",
   vrr = 0,
-  icc = "/home/huyhoang/.config/color/icc/devices/display/TPLCD_2039_Default.icm",
+  icc = "/home/huyhoang/.config/color/icc/devices/display/TPLCD_2039_Native.icm",
 })
 
 hl.monitor({

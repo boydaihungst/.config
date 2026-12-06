@@ -115,7 +115,7 @@
     adaptive_sync = false
     enable        = true
     exec          = [
-      "hyprctl keyword monitor \"eDP-1, 2560x1440@240, auto, 1, bitdepth, 8, vrr, 0, cm, auto, icc, /home/huyhoang/.config/color/icc/devices/display/Q27G42ZE.icm\""
+      "hyprctl keyword monitor \"eDP-1, 2560x1440@240, auto, 1, bitdepth, 8, vrr, 0, cm, auto, icc, /home/huyhoang/.config/color/icc/devices/display/TPLCD_2039_Native.icm\""
     ]
     mode          = "best"
     position      = "0,0"
