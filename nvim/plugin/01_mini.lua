@@ -39,8 +39,8 @@ now(function()
   require("mini.base16").setup {
     palette = {
       -- UI / Backgrounds
-      base00 = "#000000", -- base (background)
-      base01 = "#000000", -- tool / float / prompt
+      base00 = "#080a0e", -- base (background) -- NOTE: Match terminal colors
+      base01 = "#080a0e", -- tool / float / prompt
       base02 = "#26343F", -- inactive_base, tab, status bg, visual selection
       base03 = "#BCC4C9", -- split / subtle fg, inactive line number
       base04 = "#FFFFFF", -- active line number
@@ -67,7 +67,7 @@ now(function()
   Config.extend_hl("Comment", { italic = true })
   Config.extend_hl("StatusLine", { fg = "#BCC4C9", bg = "NONE" })
   Config.extend_hl("WinSeparator", { link = "FloatBorder" })
-  Config.extend_hl("FloatBorder", { bg = "#000000", fg = "#BCC4C9" })
+  Config.extend_hl("FloatBorder", { bg = "#080a0e", fg = "#BCC4C9" })
   Config.extend_hl("Folded", { bg = "NONE", fg = "#d29922" })
   Config.extend_hl("Search", { fg = "#26343F", bg = "#5C88B0", underdouble = true })
   Config.extend_hl("CurSearch", { fg = "#111317", bg = "#48B0BD" })
@@ -78,7 +78,7 @@ now(function()
   hi("NonText", { fg = "#3A3E47" })
   -- hi("TreesitterContext", { link = "CursorLine" })
   hi("WinBar", { fg = "#FFFFFF" })
-  hi("SignColumn", { bg = "#000000", fg = "#BCC4C9" })
+  hi("SignColumn", { bg = "#080a0e", fg = "#BCC4C9" })
   -- nvim-hlslens
   hi("HlSearchLens", { link = "Search", underdouble = false })
   hi("HlSearchLensNear", { link = "CurSearch", underdouble = false })

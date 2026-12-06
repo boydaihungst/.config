@@ -14,19 +14,19 @@
             "credentials": [
                 {
                     "address": "https://movie.linuxholic.com",
-                    "Name": "fedora",
+                    "Name": "MrHereAndThere",
                     "Id": "13f479fd9fee4826a3980595f9c9fb0a",
-                    "Version": "12.2.0",
-                    "DateLastAccessed": "2026-11-03T15:07:07Z",
+                    "Version": "12.4.0",
+                    "DateLastAccessed": "2026-12-01T16:00:26Z",
                     "UserId": "103f0c68fb5449068977a3df339ab935",
-                    "AccessToken": "e07e0d9bba5443c5a30dbc0dfeca4b8b",
+                    "AccessToken": "c323b548af5545bcb3431fc4045a7bab",
                     "Users": [
                         {
                             "Id": "103f0c68fb5449068977a3df339ab935",
                             "IsSignedInOffline": true
                         }
                     ],
-                    "uuid": "5d8429f0-6d1f-4adf-a637-7cef60c2eeb5",
+                    "uuid": "28bcc889-7d31-4f7a-b2ec-5e255f4625aa",
                     "username": "boydaihungst"
                 }
             ]

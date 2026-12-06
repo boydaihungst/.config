@@ -148,6 +148,9 @@ now(function()
     -- Load file as quickly as possible if run `nvim somefile`
     quickfile = {},
     -- configure picker and `vim.ui.select`
+    win = {
+      backdrop = false, -- no backdrop picker
+    },
     picker = {
       ui_select = true,
       win = {
